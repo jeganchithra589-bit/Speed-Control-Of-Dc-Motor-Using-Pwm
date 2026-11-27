@@ -1,12 +1,14 @@
 # Speed-Control-Of-Dc-Motor-Using-Pwm
-Date: 27/11/2026
-Name:Jegan P
-reg no: 212225240061
+
+# Date: 27/11/2026
+# Name:Jegan P
+# reg no: 212225240061
 
 # Aim:
     Speed Control Of Dc Motor Using Pwm
 
-### Algorithm: Speed Control of DC Motor Using PWM
+### Algorithm: 
+    Speed Control of DC Motor Using PWM
 
 1. Start the program.
 2. Declare digital pin 9 as the motor control pin and A0 as the analog input pin.
